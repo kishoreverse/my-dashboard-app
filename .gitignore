@@ -1,0 +1,14 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# env
+.env
+backend/.env
+
+# logs
+*.log
+
+# OS
+.DS_Store
